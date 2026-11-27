@@ -75,6 +75,10 @@ If you want to check which final data would be transmitted to Samedis.care via t
 Staff API calls will then write the data to a CSV file `test_output.csv`, which you can check for content.
 If the data is correct, you can switch off test mode again (set value to `false`) and run the process again.
 
+## Log messages
+
+Every `ERROR` and `WARN` message, and the `SKIP:` lines for records the source got wrong, is listed with what to check and where to fix it in [docs/log-messages-en.md](docs/log-messages-en.md) (German: [docs/log-messages-de.md](docs/log-messages-de.md)).
+
 ## CSV / Excel Import file
 
 The CSV or Excel format headers are similar to the Excel template you can download from the Samedis.care import form. The file `import/import.xlsx` (or `import.csv`) contains one example. The default headers are:
